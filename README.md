@@ -10,7 +10,7 @@
 
 * 🎓 Estudiante de último ciclo de **Desarrollo de Software** en **SENATI**.
 * 💻 Experiencia en **Soporte y Desarrollo TI**, arquitectura de bases de datos y desarrollo de aplicaciones web y móviles.
-* 🚀 Enfocado en construir soluciones escalables con **Spring Boot**, **.NET**, **Flutter** y **Kotlin**.
+* 🚀 Enfocado en construir soluciones escalables.
 
 ---
 
