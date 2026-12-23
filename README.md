@@ -8,7 +8,7 @@
 
 ### 👨‍💻 Sobre mí
 
-* 🎓 Estudiante de último ciclo de **Desarrollo de Software** en **SENATI**.
+* 🎓 Programador en ascenso
 * 💻 Experiencia en **Soporte y Desarrollo TI**, arquitectura de bases de datos y desarrollo de aplicaciones web y móviles.
 * 🚀 Enfocado en construir soluciones escalables.
 
